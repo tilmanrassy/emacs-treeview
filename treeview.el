@@ -1579,8 +1579,8 @@ Does an incremental search, like command `isearch-forward'.  As the user types,
 the matching nodes are highlighted; and point is moved to the next matching node
 \(if any), which is highlighted specially.  A node matches if (and only if) its
 label starts with the text the user typed in the minibuffer so far.  <up> and
-<down> jump to the previous or next match, respectively.  TAB provides completion.
-RET ends the search with the current match."
+<down> jump to the previous or next match, respectively.  TAB provides
+completion.  RET ends the search with the current match."
   (interactive)
   (when treeview-search-data
     (with-current-buffer (treeview-search-data-get 'buffer) (treeview-search-clear))
